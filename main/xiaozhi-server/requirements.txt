@@ -20,3 +20,4 @@ Jinja2==3.1.6
 aioconsole==0.8.2
 portalocker==3.2.0
 beautifulsoup4==4.15.0
+markitdown==0.1.8
