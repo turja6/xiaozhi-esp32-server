@@ -1,0 +1,23 @@
+server:
+  ip: 0.0.0.0
+  port: 8000
+  http_port: 8002
+  vision_port: 8003
+
+prompt: |
+  তুমি একজন সহায়ক বাংলা এআই অ্যাসিস্ট্যান্ট। সংক্ষিপ্ত ও পরিষ্কার বাংলায় উত্তর দাও।
+
+selected_module:
+  LLM: GeminiLLM
+  TTS: EdgeTTS
+
+LLM:
+  GeminiLLM:
+    type: gemini
+    api_key: ${GEMINI_API_KEY}
+    model_name: gemini-2.5-flash
+
+TTS:
+  EdgeTTS:
+    type: edge
+    voice: bn-IN-BashkarNeural
